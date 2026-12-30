@@ -2,7 +2,9 @@
 
 **Reads `30 8 * * 1-5` like a person, and lists the next times it runs**, in any time zone, even when the clocks change.
 
-[Try it without code](https://app.p-stevenson.com/dev-tools/schedule-explainer/) · [Download](https://app.p-stevenson.com/dev-tools/schedule-explainer/#download) · [Examples](examples) · [Functions](#functions)
+**▶ [Use it live in your browser](https://app.p-stevenson.com/dev-tools/schedule-explainer/)** on app.p-stevenson.com. No sign-up, and nothing to install.
+
+[Download](https://app.p-stevenson.com/dev-tools/schedule-explainer/#download) · [Examples](examples) · [Functions](#functions)
 
 [![The schedule explainer on my website, with a schedule in words and its next runs](screenshots/tool.jpg)](https://app.p-stevenson.com/dev-tools/schedule-explainer/)
 
