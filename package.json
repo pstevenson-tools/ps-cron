@@ -1,0 +1,40 @@
+{
+  "name": "ps-cron",
+  "version": "1.0.0",
+  "description": "Says a cron schedule in simple terms and lists the next times it runs, in any time zone.",
+  "keywords": [
+    "cron",
+    "crontab",
+    "cron-parser",
+    "cron-expression",
+    "scheduler",
+    "timezone",
+    "cloudflare-workers",
+    "javascript"
+  ],
+  "homepage": "https://app.p-stevenson.com/dev-tools/schedule-explainer/",
+  "bugs": "https://github.com/pstevenson-tools/ps-cron/issues",
+  "license": "MIT",
+  "author": "Peter Stevenson (https://app.p-stevenson.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pstevenson-tools/ps-cron.git"
+  },
+  "main": "dist/ps-cron.js",
+  "module": "dist/ps-cron.mjs",
+  "types": "dist/ps-cron.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/ps-cron.d.ts",
+      "import": "./dist/ps-cron.mjs",
+      "default": "./dist/ps-cron.js"
+    },
+    "./dist/*": "./dist/*"
+  },
+  "unpkg": "dist/ps-cron.min.js",
+  "jsdelivr": "dist/ps-cron.min.js",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ]
+}

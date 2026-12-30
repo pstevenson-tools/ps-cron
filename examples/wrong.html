@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a mistake looks like | ps-cron</title>
+<link rel="stylesheet" href="style.css">
+<script src="print.js"></script>
+</head>
+<body>
+<main>
+<h1>What a mistake looks like</h1>
+<p><a href="index.html">All examples</a></p>
+<script src="../dist/ps-cron.min.js"></script>
+<script>
+try { PSCron.readCron('0 25 * * *'); } catch (e) {
+  console.log(e.message);
+  console.log('Which part, counting from 0: ' + e.field);
+}
+</script>
+</main>
+</body>
+</html>

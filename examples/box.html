@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explain it as somebody types | ps-cron</title>
+<link rel="stylesheet" href="style.css">
+<script src="print.js"></script>
+</head>
+<body>
+<main>
+<h1>Explain it as somebody types</h1>
+<p><a href="index.html">All examples</a></p>
+<label>Schedule <input id="cron" spellcheck="false"></label>
+<p id="says" role="status"></p>
+<script src="../dist/ps-cron.min.js"></script>
+<script>
+document.querySelector('#cron').addEventListener('input', (e) => {
+  const says = document.querySelector('#says');
+  try { says.textContent = PSCron.sayCron(PSCron.readCron(e.target.value)); } catch (err) { says.textContent = err.message; }
+});
+</script>
+</main>
+</body>
+</html>
